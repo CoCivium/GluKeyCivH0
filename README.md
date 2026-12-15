@@ -24,3 +24,5 @@ CoLUE (least user effort), CoHUT (human attention/time), CoTime, CoBraid, CoSpee
 
 ## Living paper
 [When Civilization Outgrows the Human Mind (v0.1)](PAPER.md) | [Research discussion and corrections](https://github.com/CoCivium/GluKeyCivH0/issues).
+
+- [Nonlinear research extension v0.2](NONLINEAR.md): evolving parameters, coupled dynamics and testable alternatives.
