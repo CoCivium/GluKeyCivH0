@@ -34,3 +34,5 @@ CoLUE (least user effort), CoHUT (human attention/time), CoTime, CoBraid, CoSpee
 - [Research continuity and semantic recovery](RECOVERY.md)
 
 - [Complexity, reflexivity and intelligibility v0.5](COMPLEXITY.md)
+
+- [CoRelagrams operational semantics](CORELAGRAMS.md)
