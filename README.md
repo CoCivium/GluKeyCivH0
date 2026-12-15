@@ -21,3 +21,6 @@ Psychologists, complexity researchers, HCI and AI safety researchers, sociologis
 
 ## CoAll design implications
 CoLUE (least user effort), CoHUT (human attention/time), CoTime, CoBraid, CoSpeedo and FU are candidate design relations. Measure meaningful outcomes, not activity or backlog size. Preserve independent participation and avoid coercion. The proposal is versioned and may be corrected or superseded.
+
+## Living paper
+[When Civilization Outgrows the Human Mind (v0.1)](PAPER.md) | [Research discussion and corrections](https://github.com/CoCivium/GluKeyCivH0/issues).
