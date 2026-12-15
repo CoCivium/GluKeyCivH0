@@ -32,3 +32,5 @@ CoLUE (least user effort), CoHUT (human attention/time), CoTime, CoBraid, CoSpee
 - [Moving completion boundaries and CoScendence v0.4](PROGRESS.md)
 
 - [Research continuity and semantic recovery](RECOVERY.md)
+
+- [Complexity, reflexivity and intelligibility v0.5](COMPLEXITY.md)
