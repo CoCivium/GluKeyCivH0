@@ -28,3 +28,5 @@ CoLUE (least user effort), CoHUT (human attention/time), CoTime, CoBraid, CoSpee
 - [Nonlinear research extension v0.2](NONLINEAR.md): evolving parameters, coupled dynamics and testable alternatives.
 
 - [Agency, commons and temporal plurality v0.3](COMMONS.md)
+
+- [Moving completion boundaries and CoScendence v0.4](PROGRESS.md)
